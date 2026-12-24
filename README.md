@@ -1,16 +1,16 @@
-![임송언, 정보통신공학, 통신망과 무선통신](media/banner.png)
+![Songeon Lim, Information and Communication Engineering](media/banner.png)
 
-정보통신공학을 전공하고 있습니다. **통신망**과 **무선통신**에 관심이 있습니다.
+I'm an undergraduate student in Information and Communication Engineering, interested in **communication networks** and **wireless communications**.
 
-### 진행 중
+### Currently working on
 
-| 대회 | 분야 | 상태 |
+| Competition | Field | Status |
 |---|---|---|
-| [CONVERGE Challenge 2027](https://converge-challenge.github.io) | 6G 무선통신 | 참가 중 |
-| 제3회 스마트그리드 아이디어 공모전 | 전력·통신 | 심사 중 |
+| [CONVERGE Challenge 2027](https://converge-challenge.github.io) | 6G wireless | Participating |
+| 3rd Smart Grid Idea Contest (Korea) | Power grid communications | Under review |
 
-### 한 것
+### Done
 
-| 작업 | 내용 | 시기 |
+| Project | Summary | Period |
 |---|---|---|
-| [C 언어 문제 풀이](https://github.com/songeon0617/2026-code-test) | 프로그래머스 160문제. 배열, 문자열, 포인터와 동적 할당 | 2026.02 ~ 03 |
+| [C problem solving](https://github.com/songeon0617/2026-code-test) | 160 Programmers problems in C: arrays, strings, pointers and dynamic memory | Feb – Mar 2026 |
