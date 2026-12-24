@@ -1,4 +1,4 @@
-![Songeon Lim, Information and Communication Engineering](media/banner.png)
+![Songeon Lim, Information and Communication Engineering](media/profile-banner.png)
 
 I'm an undergraduate student in Information and Communication Engineering, interested in **communication networks**, **wireless communications** and **edge AI**.
 
