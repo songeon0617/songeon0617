@@ -8,8 +8,8 @@ I'm an undergraduate student in Information and Communication Engineering, inter
 |---|---|---|
 | [CONVERGE Challenge 2027](https://converge-challenge.github.io) | 6G wireless | Participating |
 | [ICST 2027 UAV Testing Competition](https://conf.researchr.org/track/icst-2027/icst-2027-challenge-competition-track) | Drones, software testing | Participating |
-| [DEEPX NPU Challenge 2027](https://challenge.deepx.ai/2027) | AI semiconductors, edge AI | Preparing |
-| [Superb AI × BDAI Vision AI Hackathon](https://bdai.co.kr/lectures/contest/18/) | Computer vision | Preparing |
+| [IEEE SSCS Student Circuit Contest 2027](https://sscs.ieee.org/education/sscs-student-circuit-contest/) | Analog circuit design | Preparing |
+| [Kiwoom Securities AI Trading Agent Hackathon](https://openapi.kiwoom.com/m/hackathon/hackathonIntro?dummyVal=0) | AI agents | Preparing |
 
 ### Submitted, awaiting results
 
