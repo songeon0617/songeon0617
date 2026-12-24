@@ -25,4 +25,5 @@ I'm an undergraduate student in Information and Communication Engineering, inter
 
 | Project | Summary | Period |
 |---|---|---|
+| [StopCare AI](https://github.com/songeon0617/seongnam-stopcare) | Web app that ranks bus stops in Seongnam missing key facilities, using transit data and k-nearest neighbors | Sep 2026 |
 | [C problem solving](https://github.com/songeon0617/2026-code-test) | 160 Programmers problems in C: arrays, strings, pointers and dynamic memory | Feb – Mar 2026 |
