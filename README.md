@@ -8,7 +8,6 @@ I'm an undergraduate student in Information and Communication Engineering, inter
 |---|---|---|
 | [CONVERGE Challenge 2027](https://converge-challenge.github.io) | 6G wireless | Participating |
 | [ICST 2027 UAV Testing Competition](https://conf.researchr.org/track/icst-2027/icst-2027-challenge-competition-track) | Drones, software testing | Participating |
-| ICST 2027 Prompt Engineering for IPM Derivation | AI, software testing | Preparing |
 | [IEEE SSCS Student Circuit Contest 2027](https://sscs.ieee.org/education/sscs-student-circuit-contest/) | Analog circuit design | Preparing |
 | [Kiwoom Securities AI Trading Agent Hackathon](https://openapi.kiwoom.com/m/hackathon/hackathonIntro?dummyVal=0) | AI agents | Preparing |
 
@@ -21,6 +20,7 @@ I'm an undergraduate student in Information and Communication Engineering, inter
 | KEPCO KDN Open Innovation Proposals | Power ICT |
 | DACON Human in the Loop | AI |
 | Sejong Cyber University Generative AI and Agent Contest | AI agents |
+| ICST 2027 Prompt Engineering for IPM Derivation | AI, software testing |
 
 ### Done
 
